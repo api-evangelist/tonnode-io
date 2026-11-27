@@ -1,4 +1,4 @@
-# tonnode-io
+# TONNode
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tonnode-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tonnode.io/
+TONNode provides TON blockchain infrastructure, offering hosted MCP servers for AI agents, private Mainnet LiteServer access, archive node history, and developer APIs. It enables developers to integrate TON services, access reliable node endpoints, and leverage Model Context Protocol for advanced blockchain applications.
+
+**Areas:** APIs · Payments · Analytics · Cross‑chain
+
+## TONNode on APIs.io
+
+Everything profiled for TONNode is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tonnode-io/](https://apis.io/providers/tonnode-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TONNode API](https://apis.io/apis/tonnode-io/tonnode-api/) — Public API reference for TONNode services, including MCP, LiteServers, and blockchain data endpoints.
+- [TONNode API](https://apis.io/apis/tonnode-io/tonnode-io-api/) — TONNode API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetHealthzResponse](https://apis.io/schemas/tonnode-io/tonnode-io-get-healthz-response/)
+- [GetMcpResponse](https://apis.io/schemas/tonnode-io/tonnode-io-get-mcp-response/)
+- [GetV1AccountsEqResponse](https://apis.io/schemas/tonnode-io/tonnode-io-get-v1-accounts-eq-response/)
+- [GetV1AccountsEqResponse2](https://apis.io/schemas/tonnode-io/tonnode-io-get-v1-accounts-eq-response2/)
+- [PostMcpRequest](https://apis.io/schemas/tonnode-io/tonnode-io-post-mcp-request/)
+- [PostMcpResponse](https://apis.io/schemas/tonnode-io/tonnode-io-post-mcp-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tonnode Io Context](https://apis.io/jsonld/tonnode-io/tonnode-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TONNode API Rules](https://apis.io/rules/tonnode-io/tonnode-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TONNode Authentication](https://apis.io/security/tonnode-io/tonnode-io-authentication/)
+- [TONNode Domain Security](https://apis.io/security/tonnode-io/tonnode-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TONNode Plans Pricing](https://apis.io/plans/tonnode-io/tonnode-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TONNode Rate Limits](https://apis.io/rate-limits/tonnode-io/tonnode-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tonnode.io/)
+- [Getting started](https://tonnode.io/en/docs)
+- [Pricing](https://tonnode.io/en/pricing)
+- [Blog](https://tonnode.io/en/blog)
+- [Terms of service](https://tonnode.io/en/terms)
+- [Privacy policy](https://tonnode.io/en/privacy)
+- [GitHub](https://github.com/tonnode)
+
+## API Evangelist rating
+
+**Kin Score 51.1** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 53.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.7 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 60.0 |
+
+**Agent readiness 25.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.3** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tonnode-io/](https://apis.io/providers/tonnode-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TONNode: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tonnode-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
